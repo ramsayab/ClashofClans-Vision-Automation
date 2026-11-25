@@ -23,6 +23,7 @@
 ## 📺 Demo
 
 <video src="https://github.com/user-attachments/assets/b7db2e45-f104-497e-8913-341e7cdc171a" controls width="100%"></video>
+If the video above cannot be played, watch the [demo video on YouTube](https://youtu.be/7-P7Wy_3k6I?si=eMJIiV1So34pwX9y).
 
 ---
 
