@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- BANNER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:2563eb,100:0ea5e9&height=220&section=header&text=CoC%20Vision%20%26%20Automation&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=End-to-End%20Computer%20Vision,%20Custom%20YOLO26%20Detection%20%26%20Screen%20Input%20Automation&descAlignY=60&descColor=dbeafe" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,50:0284c7,100:1e3a8a&height=220&section=header&text=CoC%20Vision%20Automation&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Custom%20YOLO26%20Object%20Detection%20%7C%20OpenCV%20Screen%20Automation&descSize=19&descAlignY=60" width="100%"/>
 
 <br/>
 
@@ -347,6 +347,6 @@ This repository was developed strictly as an **educational and engineering proje
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,50:2563eb,100:0f172a&height=100&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,50:0284c7,100:1e3a8a&height=100&section=footer" width="100%"/>
 
 </div>
