@@ -55,13 +55,11 @@ monitor = {
 }
 
 def read_number(gray_img, position, thresh, thresh_min=190, thresh_step=10):
-
     x1, y1, x2, y2 = position
     crop = gray_img[y1:y2, x1:x2]
     h_crop, w_crop = crop.shape
 
     current_thresh = thresh
-
     while current_thresh >= thresh_min:
         _, crop_thresh = cv2.threshold(crop, current_thresh, 255, cv2.THRESH_BINARY)
 
@@ -69,9 +67,7 @@ def read_number(gray_img, position, thresh, thresh_min=190, thresh_step=10):
 
         if detected_digits:
             return _build_number(detected_digits)
-
         current_thresh -= thresh_step
-
     return 0
 
 
@@ -171,7 +167,6 @@ def get_match_template_coor(img, template, method): # didnt return window relati
     else: return 0
 
 def auto_upgrade_wall(gray_img, upgrade_min_resource):
-def auto_upgrade_wall(gray_img, upgrade_min_resource):
 
     gold_value = read_number(gray_img, mygold, 230)
     elixir_value = read_number(gray_img, myelixir, 200)
@@ -205,7 +200,7 @@ def auto_upgrade_wall(gray_img, upgrade_min_resource):
         elixir_value = read_number(gray_img, myelixir, 200)
 
 
-classes = pd.read_csv("data/classes.txt", header=None)[0].to_list()
+classes = pd.read_csv("model/classes.txt", header=None)[0].to_list()
 model = YOLO("model/best.pt")
 run = True
 def stop(key):

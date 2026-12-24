@@ -1,4 +1,14 @@
+# Datasets & Training Outputs
 data/
 datasets/
 runs/
-.vscode
+model/pretrained/
+
+# Python & Jupyter Cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Editor & Debug Artifacts
+.vscode/
+debug_*.png

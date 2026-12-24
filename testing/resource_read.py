@@ -6,12 +6,16 @@ import time
 import os
 
 # --- KOORDINAT ---
-first_troops = (471, 1274, 609, 1307)
-second_troops = (630, 1274, 761, 1307)
-third_troops = (792, 1274, 918, 1307)
+first_troops = (234, 692, 293, 722)
+second_troops = (326, 692, 376, 722)
+third_troops = (413, 692, 462, 722)
+fourth_troops = (495, 692, 544, 722)
+fifth_troops = (571, 692, 630, 722)
 
-mygold = (2280, 100, 2507, 149)
-myelixir = (2280, 211, 2507, 260)
+mygold = (1115, 80, 1234, 100)
+myelixir = (1115, 136, 1234, 161)
+enemygold = (150, 137, 274, 164)
+enemyelixir = (148, 172, 272, 195)
 
 # --- FOKUS WINDOW ---
 try:
@@ -82,6 +86,7 @@ def read_number(gray_cropped_img):
             final_digits.append(d)
 
     final_digits.sort(key=lambda d: d["x"])
-    return int("".join([d["number"] for d in final_digits]))
+    number_str = "".join([d["number"] for d in final_digits])
+    return int(number_str) if number_str else 0
 
 print("Detected value:", read_number(crop_thresh))

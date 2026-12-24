@@ -7,25 +7,26 @@ import pydirectinput as pyin
 import random
 
 
-windows = gw.getWindowsWithTitle("Clash of Clans")[0]
-if not windows:
-    print(f"COC tidak Ada! Pastikan game sudah terbuka.")
+windows_list = gw.getWindowsWithTitle("Clash of Clans")
+if not windows_list:
+    print("COC tidak ditemukan! Pastikan game sudah terbuka.")
+    exit()
 
-else:
-    # Bawa jendela game ke paling depan
-    if windows.isMinimized:
-        windows.restore()
-    windows.activate() 
-    time.sleep(1)
-    
-    # Ambil koordinat spesifik jendela CoC
-    sct = mss.mss()
-    monitor = {
-        "left": windows.left,
-        "top": windows.top,
-        "width": windows.width,
-        "height": windows.height
-    }
+windows = windows_list[0]
+# Bawa jendela game ke paling depan
+if windows.isMinimized:
+    windows.restore()
+windows.activate()
+time.sleep(1)
+
+# Ambil koordinat spesifik jendela CoC
+sct = mss.mss()
+monitor = {
+    "left": windows.left,
+    "top": windows.top,
+    "width": windows.width,
+    "height": windows.height
+}
 # builder click
 pyin.click(1303 + monitor["left"], 119 + monitor['top'])
 time.sleep(1)
@@ -37,7 +38,7 @@ def find_wall_coor():
     gray = cv2.cvtColor(np.array(screenshot), cv2.COLOR_BGRA2GRAY)
     _, binary = cv2.threshold(gray, 200, 255, cv2.THRESH_BINARY)
 
-    template = cv2.imread("model/wall_text.png", 0)
+    template = cv2.imread("template/wall_text.png", 0)
     _, template_bin = cv2.threshold(template, 200, 255, cv2.THRESH_BINARY)
     # --- MATCH ---
     res = cv2.matchTemplate(binary, template_bin, cv2.TM_CCOEFF_NORMED)
