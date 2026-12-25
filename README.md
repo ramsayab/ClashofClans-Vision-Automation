@@ -9,7 +9,7 @@
 [![YOLO26s](https://img.shields.io/badge/Ultralytics-YOLO26s-00FFCD?style=for-the-badge&logo=ultralytics&logoColor=black)](https://ultralytics.com)
 [![OpenCV](https://img.shields.io/badge/OpenCV-4.x-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)](https://opencv.org)
 [![Label Studio](https://img.shields.io/badge/Annotated_With-Label_Studio-FF7058?style=for-the-badge)](https://labelstud.io/)
-[![Stars](https://img.shields.io/github/stars/ramsayab/COC_AUTOFARM?style=for-the-badge&color=2563eb)](https://github.com/ramsayab/COC_AUTOFARM/stargazers)
+[![Stars](https://img.shields.io/github/stars/ramsayab/ClashofClans-Vision-Automation?style=for-the-badge&color=2563eb)](https://github.com/ramsayab/ClashofClans-Vision-Automation/stargazers)
 
 <br/>
 
@@ -245,7 +245,7 @@ Standard OCR tools (such as Tesseract or EasyOCR) often struggle with outlined g
 ## 📁 Project Structure
 
 ```text
-COC_AUTOFARM/
+ClashofClans-Vision-Automation/
 ├── main.py                              # Main CLI script: YOLO inference, number reading & screen automation
 ├── requirements.txt                     # Python package dependencies
 ├── model/
@@ -290,8 +290,8 @@ COC_AUTOFARM/
 
 ```bash
 # Clone the repository
-git clone https://github.com/ramsayab/COC_AUTOFARM.git
-cd COC_AUTOFARM
+git clone https://github.com/ramsayab/ClashofClans-Vision-Automation.git
+cd ClashofClans-Vision-Automation
 
 # Install dependencies
 pip install -r requirements.txt
